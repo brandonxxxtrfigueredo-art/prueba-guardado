@@ -1,0 +1,16 @@
+Citas Medico
+
+Proyecto para gestionar la atención de citas por parte de los médicos
+
+
+
+
+MEDICOS:
+agenda (paciente, historia medica y receta)
+Tiene que usar la librería en archivos (persistencia de la informacion)
+
+
+
+
+definicion del producto (cortoo sencillo)
+

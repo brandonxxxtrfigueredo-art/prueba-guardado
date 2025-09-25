@@ -1,0 +1,38 @@
+REQUERIMIENTOS FUNCIONALES
+-especificar funcionalidad con detalle definido las entradas y las salidas
+
+- todo medico debe autenticarse con CC y contraseña, en cso de no existir debera permitirse con su registro
+numero de identificacion, nombre, apellido, barrio, telefono, fecha nacimiento y especialidad
+- deben manejarse minimo 5 especialidades con los medicos expertos o para asignarla al medico experto
+
+
+
+1) un paciente debe solicitar una cita en un lapso de 40 min minimo 7am y ultima 8pm (para la cita 8:20)
+(hacer que cuadre) con cualquier especialidad y puede tener varias citas en el mismo dia NO MISMA HORA
+NO TENER LA MISMA CITA DE LA MISMA ESPECIALIDAD EN DIFERENTE HORA O DIA
+el paciente puede borrar la cita pero con una justificacio
+el paciente puede reasignar una cita en caso de no poder asistir (debe ser en dias posteriores)
+despues de programar la cita , debe llegar al correo la notificacion de que si se asigno
+- la asiganacion de citas se puede hacer tambien por medico
+
+
+
+2)  al medico le dbee permitir ver el listado de citas del dia donde ve num identificacion, nombre y apellido del paciente con su edad
+- el medico podrta seleccionar al paciente para su atencion generando la descripcion de la cita o la formula medica y los examenes recomendados que deberan via correo electronico al paciente
+debera dar por cerrada la cita al finalizar la atencion
+
+- un medico podra cerrar una cita con observaciones de innasistencia cuando un paciente no se presente (estados de citas)
+- el medico podra visualizar el listado de citas atendidas y citas con inasistencia seleccionando una fecha en particular
+
+
+
+- la informacion debe persistirce en archivos binarios usando la carpeta compartida en clase
+www.archivosbinarios.com
+el estudiante puede adicionarle requerimientos segun su preferencia
+
+
+
+primera entrega:
+entrega diagrama de clases este  martes
+el documento
+generar el prototipo de como se considera la aplicacion (diseño - > figma)
